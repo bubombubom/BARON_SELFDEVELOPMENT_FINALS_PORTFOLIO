@@ -3,290 +3,561 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Emil Baron — aspiring game developer from Quezon City. Personal portfolio: about me, education, strengths, values, vision, and achievements." />
+        <title>Emil Baron | Personal Portfolio</title>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
-        <link rel="stylesheet" href="nav_style.css" />
-        <link rel="stylesheet" href="index_style.css" />
-        <title>Baron_SelfDevelopment_Welcome</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script>document.documentElement.classList.add("js");</script>
+        <script src="js/main.js" defer></script>
     </head>
     <body>
-        <nav id="nav">
-            <div class="left_links">
-                <a href="index.html">Welcome!</a>
-                <a href="works.html">My Best Works</a>
-            </div>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <div class="progress-bar" aria-hidden="true"></div>
 
-            <div class="right_links">
-                <a href="contact.html">Get in touch!</a>
-            </div>
-        </nav>
+        <!-- ================= NAVIGATION ================= -->
+        <header class="site-nav">
+            <nav class="nav-inner" aria-label="Main">
+                <a class="brand" href="index.html" aria-label="Emil Baron — home">
+                    <span class="brand-mark">EB</span>
+                    <span>Emil Baron</span>
+                </a>
 
-        <!-- HERO / WELCOME -->
-        <section id="welcome" class="hero_section">
-            <div class="short_intro">
-                <div class="text_content">
-                    <h1>Hey there!<br>I'm <span>Emil Baron</span></h1>
-                    <p>Welcome to my personal biography page! Today, you’ll learn more about who I am, my education background, what I want to become in the near future, and what I want to achieve in pursuit of my career.</p>
-                    <a href="#about">Know More! &#8964;</a>
-                </div>
-                <div class="picture1">
-                    <img src="images/picture1.png" alt="A picture of me wearing a tigger costume, roaring at the camera" />
-                </div>
-            </div>
-        </section>
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
 
-        <!-- MEET EMIL & HOBBIES -->
-        <section id="about" class="about_section">
-            <div class="introduction">
-                <div class="picture2">
-                    <img src="images/picture2.png" alt="A picture of me wearing a tigger costume with pink star glasses, looking relaxed on a chair" />
-                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" aria-current="page">Welcome!</a></li>
+                    <li><a href="works.html">My Best Works</a></li>
+                    <li><a href="competence.html">My Competence</a></li>
+                    <li><a class="nav-cta" href="contact.html">Get in touch!</a></li>
+                </ul>
+            </nav>
+        </header>
 
-                <div class="about_text_content">
-                    <h2><span>It's-a Me!</span></h2>
-                    <p>Hi! My name is Emil Reily A. Baron and I am from Cubao, Quezon City. I am a leap-year baby born in February 29, 2008, so I am both currently 18 and 4-years-old.</p>
-                    <p>I am a first-year college student from CIIT, pursuing a degree in BSEMC majoring in Game Development. I am very interested in learning different programming languages and developing other technical skills that are essential in creating games.</p>
-                </div>
-            </div>
-
-            <div class="hobbies_container">
-                <h2><span>My Hobbies</span></h2>
-                <p class="hobbies_intro">Outside of school works and activities, I usually spend my time:</p>
-
-                <!-- Gaming -->
-                <div class="hobby_row">
-                    <ul class="hobby_text">
-                        <li>
-                            <strong>Gaming: &#127918;</strong><br>
-                            As a chaotic gamer, I usually like playing FPS games like VALORANT and occasionally Counter-Strike 2. However, since my hiatus, I've been spending more time on titles like Minecraft, and osu!. I'm looking to try other games like Stardew Valley, Terraria, and Deltarune for fun!
-                        </li>
-                    </ul>
-                    <div class="hobby_image">
-                        <img src="images/valo.gif" alt="Valorant Clip 1v5 Clutch" />
-                    </div>
-                </div>
-
-                <!-- Doodling -->
-                <div class="hobby_row">
-                    <ul class="hobby_text">
-                        <li>
-                            <strong>Doodling: &#9999;&#65039;</strong><br>
-                            When I become very motivated or I just really want to burn some time, I enjoy doodling random things that come to my mind. I usually get my inspirations from pictures online and try to turn it into a digital artwork.
-                        </li>
-                    </ul>
-                    <div class="hobby_image">
-                        <img src="images/dawg.gif" alt="Daschund Hotdog Merged Together" />
-                    </div>
-                </div>
-
-                <!-- Observing and Stargazing -->
-                <div class="hobby_row">
-                    <ul class="hobby_text">
-                        <li>
-                            <strong>Observing and Stargazing: &#127747;&#127751;</strong><br>
-                            I spend some of my time outside and observing when I want to keep my mind off stressful things. At day, I get to appreciate the many landforms and bodies of water from the top of a really tall building. At night, I get to see many distant stars that form various constellations that I find cool to look at.
-                        </li>
-                    </ul>
-                    <div class="hobby_image">
-                        <img src="images/sunset_timelapse.gif" alt="Sunset Timelapse" />
-                    </div>
-                </div>
-
-                <!-- Going on Gigs -->
-                <div class="hobby_row">
-                    <ul class="hobby_text">
-                        <li>
-                            <strong>Going on Gigs: &#127908;&#127926;</strong><br>
-                            Although I don't do it as often as I used to, I like going on gigs of my favourite artists or bands. I'm very fascinated and starstruck when I am able to watch performers that I only usually listen to through Spotify or YouTube.
-                        </li>
-                    </ul>
-                    <div class="hobby_image">
-                        <img src="images/gigs.gif" alt="Lola Amour 10th Gig" />
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- MY ACADEMIC TIMELINE -->
-        <section id="education" class="education_section">
-            <div class="education_container">
-                <div class="header_title">
-                    <h2><span>My Academic<br>Timeline</span></h2>
-                </div>
-
-                <div class="timeline">
-                    <!-- 2014 - 2020 (Right) -->
-                    <div class="timeline_row right">
-                        <div class="timeline_empty"></div>
-                        <div class="timeline_center">
-                            <span class="circle green"></span>
-                            <span class="connector"></span>
+        <main id="main">
+            <!-- ================= HERO ================= -->
+            <section class="hero section--cream" id="welcome">
+                <div class="container">
+                    <div class="hero-grid">
+                        <div class="hero-text reveal">
+                            <h1 class="display display--purple">Hey there!<br />I'm <span>Emil Baron</span></h1>
+                            <p class="typed-line" aria-live="polite">
+                                <span class="typed" data-words="Game Developer in the making|3D Modeler|Digital Artist|Lifelong Learner">Game Developer in the making</span><span class="caret" aria-hidden="true"></span>
+                            </p>
+                            <p class="lead">
+                                Welcome to my personal portfolio! Here you'll get to know who I am, the experiences that shaped me, what I value, and the kind of
+                                game developer I'm working hard to become.
+                            </p>
+                            <div class="hero-actions">
+                                <a class="btn" href="#about">Know More! &#8595;</a>
+                                <a class="btn btn--ghost" href="works.html">See My Best Works &#8594;</a>
+                            </div>
                         </div>
-                        <div class="timeline_content">
-                            <h3>2014 - 2020</h3>
-                            <p class="level"><strong>Elementary</strong><br>Holy Spirit School of Cubao, Quezon City</p>
-                            <p class="address">#29 Ilang-Ilang Street, Cubao, Quezon City, 1111</p>
-                            <div class="map_embed">
-                                <iframe
-                                    title="Holy Spirit School of Cubao Street View"
-                                    src="https://www.google.com/maps/embed?pb=!4v1795312628669!6m8!1m7!1spXUiJTOKjxOX7PQysmJlUg!2m2!1d14.62262739543169!2d121.0402336585916!3f350.9885725198726!4f1.0763857678768858!5f0.5082919531308163"
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"
-                                    allowfullscreen>
-                                </iframe>
+
+                        <div class="hero-art reveal" style="--delay: 0.15s">
+                            <span class="blob blob--lime" aria-hidden="true"></span>
+                            <span class="blob blob--pink" aria-hidden="true"></span>
+                            <span class="blob blob--purple" aria-hidden="true"></span>
+                            <span class="sticker">Rawr! &#129409;</span>
+                            <div class="media-frame media-frame--lime">
+                                <img src="images/picture1.png" alt="Emil wearing a Tigger costume, roaring at the camera" data-placeholder="Add images/picture1.png" />
                             </div>
                         </div>
                     </div>
 
-                    <!-- 2020 - 2024 (Left) -->
-                    <div class="timeline_row left">
-                        <div class="timeline_content">
-                            <h3>2020 - 2024</h3>
-                            <p class="level"><strong>Junior High School</strong><br>APEC Schools - Dasmariñas</p>
-                            <p class="address">3175 IMB Bldg. Km 29 E. Aguinaldo Highway,<br>Salitran 2, Dasmariñas City, Cavite, 4114</p>
-                            <div class="map_embed">
-                                <iframe
-                                    title="APEC Schools - Dasmariñas Street View"
-                                    src="https://www.google.com/maps/embed?pb=!4v1795312660647!6m8!1m7!1sJSVdY_PdjDOImUVxGoletQ!2m2!1d14.34338518099974!2d120.9372923231642!3f282.8777640767083!4f6.169420289183478!5f0.400325989738461"
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"
-                                    allowfullscreen>
-                                </iframe>
-                            </div>
-                        </div>
-                        <div class="timeline_center">
-                            <span class="connector"></span>
-                            <span class="circle purple"></span>
-                        </div>
-                        <div class="timeline_empty"></div>
-                    </div>
+                    <nav class="jump-links reveal" aria-label="Sections on this page">
+                        <a class="chip" href="#about">&#128075; About Me</a>
+                        <a class="chip" href="#education">&#127891; Education</a>
+                        <a class="chip" href="#strengths">&#128170; Strengths &amp; Weaknesses</a>
+                        <a class="chip" href="#values">&#129517; Values</a>
+                        <a class="chip" href="#vision">&#128301; Vision &amp; Mission</a>
+                        <a class="chip" href="#achievements">&#127942; Achievements</a>
+                    </nav>
+                </div>
+            </section>
 
-                    <!-- 2024 - 2026 (Right) -->
-                    <div class="timeline_row right">
-                        <div class="timeline_empty"></div>
-                        <div class="timeline_center">
-                            <span class="circle pink"></span>
-                            <span class="connector"></span>
+            <!-- ================= 1. ABOUT ME ================= -->
+            <section class="section section--purple" id="about">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="media-frame media-frame--lime reveal">
+                            <img src="images/picture2.png" alt="Emil in a Tigger costume with pink star glasses, relaxing on a chair" data-placeholder="Add images/picture2.png" />
                         </div>
-                        <div class="timeline_content">
-                            <h3>2024 - 2026</h3>
-                            <p class="level"><strong>Senior High School</strong><br>STI College Cubao</p>
-                            <p class="address">STI Academic Center, P. Tuazon Boulevard<br>corner 5th Avenue, Cubao, Quezon City, 1109</p>
-                            <div class="map_embed">
-                                <iframe
-                                    title="STI College Cubao Street View"
-                                    src="https://www.google.com/maps/embed?pb=!4v1795312690114!6m8!1m7!1sQtpfqmo3yOMJ4nFX4pJOjQ!2m2!1d14.6165220828392!2d121.0535859950445!3f99.22248499759147!4f15.695660157482763!5f1.1105305478851781"
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"
-                                    allowfullscreen>
-                                </iframe>
+
+                        <div class="about-text reveal" style="--delay: 0.1s">
+                            <span class="eyebrow">01 · About Me</span>
+                            <h2 class="title"><span>It's-a Me!</span></h2>
+                            <p>
+                                Hi! I'm <strong>Emil Reily A. Baron</strong> from Cubao, Quezon City — a leap-year baby born on February 29, 2008, which means I
+                                only get a "real" birthday every four years.
+                            </p>
+                            <p>
+                                I'm a first-year college student at CIIT taking up <strong>BS Entertainment and Multimedia Computing</strong>, majoring in
+                                <strong>Game Development</strong>. I'm curious, fair-minded, and cooperative, and I love figuring out <em>how</em> things work
+                                — which is exactly why I want to learn programming languages and the technical skills behind the games I grew up playing.
+                            </p>
+
+                            <div class="facts">
+                                <div class="fact"><b>Feb 29</b><span>Leap-year birthday</span></div>
+                                <div class="fact"><b>BSEMC</b><span>Game Development</span></div>
+                                <div class="fact"><b>QC</b><span>Cubao, Quezon City</span></div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Present (Left) -->
-                    <div class="timeline_row left last_row">
-                        <div class="timeline_content">
-                            <h3>Present</h3>
-                            <p class="level"><strong>College</strong><br>College of Innovation and Integrated Technology</p>
-                            <p class="address">Interweave: 94 Kamuning Road, Brgy. Kamuning,<br>Quezon City, 1103</p>
-                            <div class="map_embed">
-                                <iframe
-                                    title="CIIT College of Arts and Technology Street View"
-                                    src="https://www.google.com/maps/embed?pb=!4v1795312805851!6m8!1m7!1sUhrAf0bHleZoLY-CrP7cbQ!2m2!1d14.6296112530113!2d121.0418392364588!3f125.17752833646888!4f25.735959185461383!5f0.40004159494477814"
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"
-                                    allowfullscreen>
-                                </iframe>
+                    <!-- Interests & passions -->
+                    <div class="subhead">
+                        <h2 class="title reveal"><span>What Drives Me</span></h2>
+                        <div class="passion-grid">
+                            <article class="card reveal">
+                                <div class="icon" aria-hidden="true">&#127918;</div>
+                                <h3>Making Games</h3>
+                                <p>Games mix stories, art, and logic into one experience. I want to build worlds that players remember.</p>
+                            </article>
+                            <article class="card reveal" style="--delay: 0.08s">
+                                <div class="icon" aria-hidden="true">&#128187;</div>
+                                <h3>Learning to Code</h3>
+                                <p>I'm still a beginner, but I enjoy the "aha!" moment when a piece of code finally works the way I planned.</p>
+                            </article>
+                            <article class="card reveal" style="--delay: 0.16s">
+                                <div class="icon" aria-hidden="true">&#127912;</div>
+                                <h3>Art &amp; Visuals</h3>
+                                <p>From traditional sketches to digital art and 3D models, I like turning ideas in my head into something people can see.</p>
+                            </article>
+                        </div>
+
+                        <h3 class="title reveal" style="font-size: clamp(1.8rem, 1rem + 3vw, 3.5rem)"><span>My Hobbies</span></h3>
+                        <p class="lead reveal" style="margin-bottom: clamp(28px, 4vw, 50px)">Outside of schoolwork and activities, I usually spend my time:</p>
+
+                        <div class="hobby reveal">
+                            <div class="hobby-text">
+                                <h3>Drawing &#9999;&#65039;</h3>
+                                <p>
+                                    When I get really motivated, or just want to pass the time, I draw whatever random ideas come to mind. I usually find inspiration
+                                    in pictures online and try to turn them into my own digital artwork.
+                                </p>
+                            </div>
+                            <div class="media-frame">
+                                <img src="images/dawg.gif" alt="Animated drawing of a dachshund and hotdog merged together" loading="lazy" style="object-fit: contain; background: #fff" />
                             </div>
                         </div>
-                        <div class="timeline_center">
-                            <span class="connector"></span>
-                            <span class="circle green"></span>
+
+                        <div class="hobby reveal">
+                            <div class="hobby-text">
+                                <h3>3D Modeling &#129302;</h3>
+                                <p>
+                                    3D modeling lets me use my creativity to make assets for games, a skill that will be very useful in game development. With it,
+                                    I can turn simple geometric shapes and my own ideas into pieces of a virtual world.
+                                </p>
+                            </div>
+                            <div class="media-frame">
+                                <img src="images/3d_rocket_maya.jpg" alt="A cartoon rocket being modeled in Autodesk Maya" loading="lazy" />
+                            </div>
                         </div>
-                        <div class="timeline_empty"></div>
+
+                        <blockquote class="reflection reveal">
+                            <strong>Reflection</strong>
+                            Drawing and 3D modeling started as ways to pass the time, but they slowly made me curious about where art like mine could go.
+                            When I realized that games bring drawings, models, and stories to life in a world people can actually play in, I knew game
+                            development was where my hobbies and my curiosity could meet.
+                        </blockquote>
                     </div>
                 </div>
+            </section>
+
+            <!-- ================= 2. EDUCATIONAL BACKGROUND ================= -->
+            <section class="section section--cream" id="education">
+                <div class="container">
+                    <div class="reveal" style="text-align: center">
+                        <span class="eyebrow">02 · Educational Background</span>
+                        <h2 class="title title--center title--pink"><span>My Academic Timeline</span></h2>
+                        <p class="lead">Every school I attended taught me something beyond the lessons in class. Here's my journey so far.</p>
+                    </div>
+
+                    <ol class="timeline">
+                        <li class="tl-item reveal">
+                            <span class="tl-dot" aria-hidden="true"></span>
+                            <div class="card">
+                                <span class="tl-year">2014 – 2020</span>
+                                <span class="tl-level">Elementary</span>
+                                <p class="tl-school">Holy Spirit School of Cubao, Quezon City</p>
+                                <p class="tl-address">#29 Ilang-Ilang Street, Cubao, Quezon City, 1111</p>
+                                <p class="reflection">
+                                    This is where my curiosity started. I learned the basics, made my first friends, and discovered how much I enjoy drawing.
+                                </p>
+                                <button class="map-toggle" aria-expanded="false" aria-controls="map-1">&#128205; <span class="label">Show Street View</span></button>
+                                <div class="map-embed" id="map-1" data-title="Holy Spirit School of Cubao Street View"
+                                    data-src="https://www.google.com/maps/embed?pb=!4v1795312628669!6m8!1m7!1spXUiJTOKjxOX7PQysmJlUg!2m2!1d14.62262739543169!2d121.0402336585916!3f350.9885725198726!4f1.0763857678768858!5f0.5082919531308163"></div>
+                            </div>
+                        </li>
+
+                        <li class="tl-item reveal">
+                            <span class="tl-dot tl-dot--purple" aria-hidden="true"></span>
+                            <div class="card">
+                                <span class="tl-year">2020 – 2024</span>
+                                <span class="tl-level">Junior High School</span>
+                                <p class="tl-school">APEC Schools – Dasmariñas</p>
+                                <p class="tl-address">3175 IMB Bldg. Km 29 E. Aguinaldo Highway, Salitran 2, Dasmariñas City, Cavite, 4114</p>
+                                <p class="reflection">
+                                    Moving to a new city and studying through the pandemic pushed me to be more independent. Keeping Merit status for four
+                                    straight years showed me I can stay consistent when I have clear goals.
+                                </p>
+                                <button class="map-toggle" aria-expanded="false" aria-controls="map-2">&#128205; <span class="label">Show Street View</span></button>
+                                <div class="map-embed" id="map-2" data-title="APEC Schools – Dasmariñas Street View"
+                                    data-src="https://www.google.com/maps/embed?pb=!4v1795312660647!6m8!1m7!1sJSVdY_PdjDOImUVxGoletQ!2m2!1d14.34338518099974!2d120.9372923231642!3f282.8777640767083!4f6.169420289183478!5f0.400325989738461"></div>
+                            </div>
+                        </li>
+
+                        <li class="tl-item reveal">
+                            <span class="tl-dot tl-dot--pink" aria-hidden="true"></span>
+                            <div class="card">
+                                <span class="tl-year">2024 – 2026</span>
+                                <span class="tl-level">Senior High School</span>
+                                <p class="tl-school">STI College Cubao</p>
+                                <p class="tl-address">STI Academic Center, P. Tuazon Boulevard corner 5th Avenue, Cubao, Quezon City, 1109</p>
+                                <p class="reflection">
+                                    Coming back to Cubao felt like a fresh start. Group projects here taught me that I work best as part of a team, and that's
+                                    where I first realized I wanted a career in tech and games.
+                                </p>
+                                <button class="map-toggle" aria-expanded="false" aria-controls="map-3">&#128205; <span class="label">Show Street View</span></button>
+                                <div class="map-embed" id="map-3" data-title="STI College Cubao Street View"
+                                    data-src="https://www.google.com/maps/embed?pb=!4v1795312690114!6m8!1m7!1sQtpfqmo3yOMJ4nFX4pJOjQ!2m2!1d14.6165220828392!2d121.0535859950445!3f99.22248499759147!4f15.695660157482763!5f1.1105305478851781"></div>
+                            </div>
+                        </li>
+
+                        <li class="tl-item reveal">
+                            <span class="tl-dot" aria-hidden="true"></span>
+                            <div class="card">
+                                <span class="tl-year">Present</span>
+                                <span class="tl-level">College</span>
+                                <p class="tl-school">College of Innovation and Integrated Technology (CIIT)</p>
+                                <p class="tl-address">Interweave: 94 Kamuning Road, Brgy. Kamuning, Quezon City, 1103</p>
+                                <p class="reflection">
+                                    Now I'm learning programming, 3D modeling, and design all at once. It's challenging as a beginner, but every lesson is a
+                                    step toward making my own games.
+                                </p>
+                                <button class="map-toggle" aria-expanded="false" aria-controls="map-4">&#128205; <span class="label">Show Street View</span></button>
+                                <div class="map-embed" id="map-4" data-title="CIIT College of Arts and Technology Street View"
+                                    data-src="https://www.google.com/maps/embed?pb=!4v1795312805851!6m8!1m7!1sUhrAf0bHleZoLY-CrP7cbQ!2m2!1d14.6296112530113!2d121.0418392364588!3f125.17752833646888!4f25.735959185461383!5f0.40004159494477814"></div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- ================= 3. STRENGTHS & WEAKNESSES ================= -->
+            <section class="section section--pink" id="strengths">
+                <div class="container">
+                    <div class="reveal">
+                        <span class="eyebrow">03 · Strengths &amp; Weaknesses</span>
+                        <h2 class="title"><span>What My Results Say</span></h2>
+                        <p class="lead" style="margin-bottom: clamp(30px, 4vw, 50px)">
+                            The self-assessments we took in class helped me see myself more clearly. Here's what they showed and how I plan to use it.
+                        </p>
+                    </div>
+
+                    <!-- Assessment insights -->
+                    <div class="assess-grid">
+                        <article class="card reveal">
+                            <span class="tag">Personality Test</span>
+                            <h3>Big Five Traits</h3>
+                            <p>My top traits show I'm open to new ideas, organized when I have goals, and value cooperation.</p>
+                            <!-- Edit the --level values if you want the bars to match your actual scores -->
+                            <div class="meter">
+                                <div class="meter-row">Openness <span>High</span><span class="meter-bar"><i style="--level: 85%"></i></span></div>
+                                <div class="meter-row">Conscientiousness <span>High</span><span class="meter-bar"><i style="--level: 78%"></i></span></div>
+                                <div class="meter-row">Agreeableness <span>High</span><span class="meter-bar"><i style="--level: 88%"></i></span></div>
+                            </div>
+                        </article>
+
+                        <article class="card reveal" style="--delay: 0.08s">
+                            <span class="tag">VIA Character Strengths</span>
+                            <h3>My Signature Strengths</h3>
+                            <p>The strengths that came out strongest for me:</p>
+                            <div class="chip-row" style="margin-top: 14px">
+                                <span class="chip chip--lime">Curiosity</span>
+                                <span class="chip chip--purple">Fairness</span>
+                                <span class="chip chip--pink">Teamwork</span>
+                                <span class="chip chip--lime">Kindness</span>
+                                <span class="chip">Appreciation of Beauty</span>
+                            </div>
+                        </article>
+
+                        <article class="card reveal" style="--delay: 0.16s">
+                            <span class="tag">Learning Style Inventory</span>
+                            <h3>Visual Learner &#128064;</h3>
+                            <p>
+                                I understand things best when I can see them. That's why I use diagrams, examples, color-coding, and visual planners to study and
+                                organize my tasks.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Strengths vs areas to improve -->
+                    <div class="sw-grid">
+                        <div class="sw-col reveal">
+                            <h3><span class="chip chip--lime">&#10003;</span> Strengths</h3>
+                            <ul class="sw-list">
+                                <li>
+                                    <details class="sw-item" open>
+                                        <summary>Curiosity</summary>
+                                        <div class="sw-body">
+                                            <p>I stay curious about <em>how</em> things work, not just <em>what</em> they are.</p>
+                                            <p class="plan"><b>How it helps me:</b> it keeps me learning new tools and programming languages, even when they're hard.</p>
+                                        </div>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details class="sw-item">
+                                        <summary>Fairness</summary>
+                                        <div class="sw-body">
+                                            <p>I try to keep an open mind, consider both sides of a situation, and treat everyone with the same respect.</p>
+                                            <p class="plan"><b>How it helps me:</b> teammates trust me to listen and help settle disagreements calmly.</p>
+                                        </div>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details class="sw-item">
+                                        <summary>Teamwork</summary>
+                                        <div class="sw-body">
+                                            <p>I enjoy working as a team. I try to communicate well and find ways for everyone to work together and succeed.</p>
+                                            <p class="plan"><b>How it helps me:</b> games are built by teams, so this is a skill I'll use every day in my career.</p>
+                                        </div>
+                                    </details>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="sw-col reveal" style="--delay: 0.1s">
+                            <h3><span class="chip chip--purple">&#8599;</span> Areas to Improve</h3>
+                            <ul class="sw-list">
+                                <li>
+                                    <details class="sw-item" open>
+                                        <summary>Leadership</summary>
+                                        <div class="sw-body">
+                                            <p>I work better as a teammate than as someone who supervises and oversees everything in a group.</p>
+                                            <p class="plan"><b>My plan:</b> volunteer to lead small parts of group projects first, then slowly take on bigger roles.</p>
+                                        </div>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details class="sw-item">
+                                        <summary>Bravery</summary>
+                                        <div class="sw-body">
+                                            <p>I tend to overthink how my ideas will turn out, which holds me back from taking risks.</p>
+                                            <p class="plan"><b>My plan:</b> share rough ideas early and treat mistakes as feedback, not failure.</p>
+                                        </div>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details class="sw-item">
+                                        <summary>Self-Regulation</summary>
+                                        <div class="sw-body">
+                                            <p>Because I overthink, I sometimes let my emotions take over my thoughts and actions, which affects my mental and physical health.</p>
+                                            <p class="plan"><b>My plan:</b> set small, realistic goals, schedule real rest, and ask for help when I need it.</p>
+                                        </div>
+                                    </details>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <blockquote class="reflection reveal">
+                        <strong>Reflection</strong>
+                        These tests showed me that my strengths can support my studies and my future in game programming. My weaknesses aren't permanent.
+                        They're skills I can build little by little through practice, feedback, and new experiences.
+                    </blockquote>
+                </div>
+            </section>
+
+            <!-- ================= 4. VALUES & GUIDING PRINCIPLES ================= -->
+            <section class="section section--cream" id="values">
+                <div class="container">
+                    <div class="reveal" style="text-align: center">
+                        <span class="eyebrow">04 · Values &amp; Guiding Principles</span>
+                        <h2 class="title title--center title--purple"><span>What I Stand For</span></h2>
+                        <p class="lead">These beliefs guide the way I make decisions, treat people, and approach my work.</p>
+                    </div>
+
+                    <div class="values-grid" style="margin-top: clamp(30px, 4vw, 50px)">
+                        <article class="card value-card reveal">
+                            <span class="num">01</span>
+                            <h3>Collaboration</h3>
+                            <p>Big goals are reached together. I'd rather lift the whole team than shine alone.</p>
+                        </article>
+                        <article class="card value-card reveal" style="--delay: 0.06s">
+                            <span class="num">02</span>
+                            <h3>Respect &amp; Fairness</h3>
+                            <p>Everyone deserves to be heard. I listen to both sides before deciding anything.</p>
+                        </article>
+                        <article class="card value-card reveal" style="--delay: 0.12s">
+                            <span class="num">03</span>
+                            <h3>Kindness</h3>
+                            <p>Small acts of care make spaces safer for people to grow, so I try to be kind first.</p>
+                        </article>
+                        <article class="card value-card reveal">
+                            <span class="num">04</span>
+                            <h3>Curiosity</h3>
+                            <p>Asking "how does this work?" is how I learn. I'd rather understand than just memorize.</p>
+                        </article>
+                        <article class="card value-card reveal" style="--delay: 0.06s">
+                            <span class="num">05</span>
+                            <h3>Growth over Perfection</h3>
+                            <p>Mistakes are part of learning. I try to learn from them instead of giving up.</p>
+                        </article>
+                        <article class="card value-card reveal" style="--delay: 0.12s">
+                            <span class="num">06</span>
+                            <h3>Purpose in Creating</h3>
+                            <p>What I make should mean something, whether it entertains, teaches, or spreads positivity.</p>
+                        </article>
+                    </div>
+
+                    <div class="belief reveal">
+                        <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+                        <p>
+                            I believe <strong>collaboration and companionship</strong> take a team further toward its goals. Skills make us better at our
+                            work, but being cooperative and treating teammates like companions creates a healthy environment where everyone can grow and
+                            succeed together.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 5. VISION & MISSION ================= -->
+            <section class="section section--lime" id="vision">
+                <div class="container">
+                    <div class="reveal" style="text-align: center">
+                        <span class="eyebrow">05 · Personal Vision &amp; Mission</span>
+                        <h2 class="title title--center"><span>Where I'm Headed</span></h2>
+                    </div>
+
+                    <div class="vm-grid">
+                        <article class="card vm-card vm-card--purple reveal">
+                            <h3><span>Vision</span></h3>
+                            <p>
+                                To become a game developer who creates interactive experiences for all ages that shed light on social issues and promote
+                                positivity among players.
+                            </p>
+                        </article>
+                        <article class="card vm-card vm-card--pink reveal" style="--delay: 0.1s">
+                            <h3><span>Mission</span></h3>
+                            <p>
+                                I am committed to using games to create experiences, through creative storytelling and unique visuals, that go beyond
+                                entertainment, turning societal issues into engaging experiences that teach valuable lessons.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="card vm-why reveal">
+                        <h3>Why this matters to me</h3>
+                        <p>
+                            Games reach people of every age. They can make people laugh, think, and care about things they might otherwise ignore. I want my
+                            curiosity, my love for art, and my belief in teamwork to come together in games that leave players a little kinder than before.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 6. ACHIEVEMENTS & MILESTONES ================= -->
+            <section class="section section--purple" id="achievements">
+                <div class="container">
+                    <div class="reveal">
+                        <span class="eyebrow">06 · Achievements &amp; Milestones</span>
+                        <h2 class="title"><span>Through Hardships, I Achieved:</span></h2>
+                        <p class="lead" style="margin-bottom: clamp(30px, 5vw, 60px)">Click a photo to view it larger.</p>
+                    </div>
+
+                    <div class="ach-list">
+                        <article class="ach reveal">
+                            <div class="ach-text">
+                                <span class="chip chip--lime">Grades 7 – 10 · APEC Schools</span>
+                                <h3>Consecutive Merit Status in Junior High School</h3>
+                                <p>
+                                    I kept Merit status for four straight years, even while adjusting to a new school and distance learning. It proved I can stay
+                                    disciplined and consistent for the long haul.
+                                </p>
+                            </div>
+                            <button class="media-frame" data-lightbox data-caption="Recognition Day 2021: Merit Award, APEC Schools – Dasmariñas">
+                                <img src="images/jhs_achievement.jpg" alt="APEC Schools Dasmariñas Recognition Day 2021 Merit Award for Emil Reily A. Baron" loading="lazy" />
+                            </button>
+                        </article>
+
+                        <article class="ach reveal">
+                            <div class="ach-text">
+                                <span class="chip chip--pink">Grades 11 – 12 · STI College Cubao</span>
+                                <h3>Consecutive Honors in Senior High School</h3>
+                                <p>
+                                    Earning honors in both years of Senior High showed me that the habits I built in junior high actually stuck. It gave me the
+                                    confidence to pursue a demanding course like game development.
+                                </p>
+                            </div>
+                            <button class="media-frame" data-lightbox data-caption="Class of 2026 graduation: receiving my honors medal, STI College Cubao">
+                                <img src="images/shs_achievement.jpg" alt="Emil on stage receiving his honors medal at the STI College Cubao Class of 2026 graduation" loading="lazy" style="object-position: center 25%" />
+                            </button>
+                        </article>
+
+                        <article class="ach reveal">
+                            <div class="ach-text">
+                                <span class="chip">Milestone · 2026</span>
+                                <h3>Starting My Game Development Journey at CIIT</h3>
+                                <p>
+                                    Getting into BSEMC – Game Development is the first real step toward my vision. My personal milestone this year is learning
+                                    my first game engine and finishing a small playable prototype.
+                                </p>
+                            </div>
+                            <div class="card" style="text-align: center">
+                                <p style="font-size: 3rem; line-height: 1">&#127918;</p>
+                                <p style="font-weight: 800; margin-top: 8px">Level 1: Unlocked</p>
+                                <p style="font-size: var(--fs-small)">Next quest: first playable prototype</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 7. BEST WORKS CTA ================= -->
+            <section class="section section--cream cta-band">
+                <div class="container reveal">
+                    <span class="eyebrow">07 · Best Works &amp; Creative Outputs</span>
+                    <h2 class="title title--center title--pink"><span>Want to see what I've made?</span></h2>
+                    <p class="lead">Check out my IR-001 projects and the 3D models, UI/UX designs, and artworks that show how I'm growing.</p>
+                    <div class="hero-actions" style="margin-top: 30px">
+                        <a class="btn" href="works.html">Explore My Best Works &#8594;</a>
+                        <a class="btn btn--pink" href="contact.html">Get in touch!</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <a class="brand" href="index.html"><span class="brand-mark">EB</span><span>Emil Baron</span></a>
+                <ul class="footer-links">
+                    <li><a href="index.html">Welcome</a></li>
+                    <li><a href="works.html">Best Works</a></li>
+                    <li><a href="competence.html">Competence</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="socials-mini">
+                    <a href="https://instagram.com/emilryle" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="images/instagram_logo.svg" alt="" /></a>
+                    <a href="https://facebook.com/emil.reily" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="images/facebook_logo.svg" alt="" /></a>
+                    <a href="https://www.linkedin.com/in/emil-baron-a58564402/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="images/linkedin_logo.svg" alt="" /></a>
+                </div>
+                <p class="footer-note">&copy; <span data-year>2026</span> Emil Reily A. Baron · Self-Development Portfolio</p>
             </div>
-        </section>
+        </footer>
 
-        <!-- CAREER GOALS, STRENGTHS & WEAKNESSES, ACHIEVEMENTS -->
-        <section id="goals" class="goals_section">
-            <div class="goals_container">
-                <!-- Strengths & Weaknesses -->
-                <div class="sw_block">
-                    <h2><span>My Strengths<br>and Weaknesses:</span></h2>
+        <button class="to-top" aria-label="Back to top">&#8593;</button>
 
-                    <div class="two_col_grid">
-                        <div class="sw_col">
-                            <h3>Strengths:</h3>
-                            <ul>
-                                <li><strong>Curiosity</strong> - I remain curious to understand how things work, rather than just knowing what they are.</li>
-                                <li><strong>Fairness</strong> - I always try to keep an open mind by considering both sides of the situation, and treat everyone with the same amount of respect.</li>
-                                <li><strong>Teamwork</strong> - I enjoy working as a team. I try my best to communicate effectively and find different ways for my team to work properly and succeed.</li>
-                            </ul>
-                        </div>
-
-                        <div class="sw_col">
-                            <h3>Weaknesses:</h3>
-                            <ul>
-                                <li><strong>Leadership</strong> - I find myself working better as a teammate rather than someone who supervises and overlooks everything within a group.</li>
-                                <li><strong>Bravery</strong> - I tend to overthink the outcomes of my ideas which inhibit my ability to take risks.</li>
-                                <li><strong>Self-Regulation</strong> - In connection to overthinking, I let my emotions take over my thoughts and actions which affect my mental and physical health.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="personal_belief">
-                        <h3>I personally believe that:</h3>
-                        <p><strong>Collaboration and Companionship</strong> can help bring a team farther towards their goals and to success. Although skills can improve proficiency in a professional setting, being cooperative and treating teammates like companions creates a healthy environment where everyone can grow and achieve together.</p>
-                    </div>
-                </div>
-
-                <!-- Vision & Mission -->
-                <div class="vm_block">
-                    <div class="two_col_grid">
-                        <div class="vm_col">
-                            <h2><span>Vision</span></h2>
-                            <ul>
-                                <li>To become a Game Developer that creates interactive experiences for all ages which aim to shed a light on social issues and promote positivity among players.</li>
-                            </ul>
-                        </div>
-
-                        <div class="vm_col">
-                            <h2><span>Mission</span></h2>
-                            <ul>
-                                <li>I am committed to use the gaming platform to create experiences through creative storytelling and unique visuals that go beyond entertaining, turning societal issues into engaging experiences that teach valuable lessons.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Hardships & Achievements -->
-                <div class="achievements_block">
-                    <h2 class="achievements_heading"><span>Through unforgettable hardships and experiences, I achieved:</span></h2>
-
-                    <div class="achievement_item">
-                        <ul>
-                            <li>A consecutive Merit status in Junior High School from Grade 7 up to Grade 10</li>
-                        </ul>
-                        <div class="achievement_image">
-                            <img src="images/jhs_achievement.png" alt="Junior High School Consecutive Merit Status Certificate" />
-                        </div>
-                    </div>
-
-                    <div class="achievement_item">
-                        <ul>
-                            <li>A consecutive Honorary status in Senior High School from Grade 11 to Grade 12</li>
-                        </ul>
-                        <div class="achievement_image">
-                            <img src="images/shs_achievement.png" alt="Senior High School Consecutive Honorary Status Certificate" />
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- Lightbox for certificates -->
+        <dialog class="modal lightbox" id="lightbox" aria-label="Image preview">
+            <button class="modal-close" data-close aria-label="Close">&times;</button>
+            <div class="modal-media"><img src="" alt="" /></div>
+            <div class="modal-body"></div>
+        </dialog>
     </body>
 </html>
-

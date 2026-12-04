@@ -3,58 +3,222 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Emil Baron's best works: branding, 3D models, UI/UX, digital art, and traditional art." />
+        <title>My Best Works | Emil Baron</title>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
-        <link rel="stylesheet" href="nav_style.css" />
-        <link rel="stylesheet" href="works_style.css" />
-        <title>Baron_SelfDevelopment_Works</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script>document.documentElement.classList.add("js");</script>
+        <script src="js/main.js" defer></script>
     </head>
     <body>
-        <nav id="nav">
-            <div class="left_links">
-                <a href="index.html">Welcome!</a>
-                <a href="works.html">My Best Works</a>
-            </div>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <div class="progress-bar" aria-hidden="true"></div>
 
-            <div class="right_links">
-                <a href="contact.html">Get in touch!</a>
-            </div>
-        </nav>
+        <header class="site-nav">
+            <nav class="nav-inner" aria-label="Main">
+                <a class="brand" href="index.html" aria-label="Emil Baron — home">
+                    <span class="brand-mark">EB</span>
+                    <span>Emil Baron</span>
+                </a>
 
-        <main class="works_section">
-            <div class="works_container">
-                <div class="works_header">
-                    <h1><span>My Best Works</span></h1>
-                    <p>A collection of my favorite games, digital artworks, and creative projects so far.</p>
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Welcome!</a></li>
+                    <li><a href="works.html" aria-current="page">My Best Works</a></li>
+                    <li><a href="competence.html">My Competence</a></li>
+                    <li><a class="nav-cta" href="contact.html">Get in touch!</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+            <section class="page-head">
+                <div class="container reveal">
+                    <span class="eyebrow">Best Works &amp; Creative Outputs</span>
+                    <h1 class="display display--purple"><span>My Best Works</span></h1>
+                    <p class="lead">
+                        My IR-001 projects and the creative work that shows how I'm growing, from personal branding to 3D, UI/UX, and art.
+                        Click any card to see the story behind it.
+                    </p>
+
+                    <div class="toolkit reveal">
+                        <h2>My Toolkit</h2>
+                        <ul>
+                            <li><img src="images/tools/photoshop.png" alt="" /><span>Adobe Photoshop</span></li>
+                            <li><img src="images/tools/fresco.png" alt="" /><span>Adobe Fresco</span></li>
+                            <li><img src="images/tools/maya.png" alt="" /><span>Autodesk Maya</span></li>
+                            <li><img src="images/tools/figma.png" alt="" /><span>Figma</span></li>
+                            <li><img src="images/tools/vscode.png" alt="" /><span>VS Code</span></li>
+                        </ul>
+                    </div>
                 </div>
+                <div class="container">
+            <nav class="jump-links reveal" aria-label="Sections on this page" style="margin-top: 28px; justify-content: flex-start">
+                <a class="chip" href="#ir001">&#127183; IR-001</a>
+                <a class="chip" href="#evidence">&#127793; Evidence of Growth</a>
+            </nav>
+            </div>
+            </section>
 
-                <div class="works_grid">
-                    <!-- Work 1 -->
-                    <article class="work_card">
-                        <div class="work_preview">
-                            <img src="images/work1.png" alt="Project 1 Preview" />
+            <section class="works-section" id="ir001">
+                <div class="container">
+                    <div class="works-head reveal">
+                        <span class="eyebrow">IR-001</span>
+                        <h2 class="title title--pink"><span>IR-001 Projects</span></h2>
+                        <p class="lead">Activities from IR-001 where I turned self-reflection into creative work.</p>
+                    </div>
+                    <div class="works-grid">
+                    <article class="work-card reveal"
+                        data-details="A personal trading card that presents me like a game character. My Ability is Curiosity: I research different, unique methods to solve a problem. My moves are Fairness (I make sure everyone in the group contributes equally) and Teamwork (I divide tasks equally and support members who are struggling). My weakness is Self-Regulation, my type is Game Developer, and my tagline is &quot;Prioritizing Education Through Entertainment For All.&quot;"
+                        data-reflection="Designing my own card made me think hard about how I want people to see me. Turning my strengths and weakness into game stats made self-reflection feel fun, and it fits who I want to become."
+                        data-tools="Adobe Photoshop, Personal branding">
+                        <div class="work-preview">
+                            <img src="images/work_trading_card.jpg" alt="Emil's personal trading card with Curiosity, Fairness, and Teamwork abilities" loading="lazy" style="object-position: center 20%" />
                         </div>
-                        <div class="work_info">
-                            <span class="work_tag">Brand Launch</span>
+                        <div class="work-info">
+                            <span class="work-tag">IR-001 · Personal Branding</span>
                             <h2>LIME Trading Card</h2>
-                            <p>This trading card showcases my branding through consistent colors, unique style, and most importantly shows <STRONG>WHO</STRONG> I am.</p>
+                            <p>My personal trading card. It uses consistent colors and a unique style, and most importantly shows <strong>WHO</strong> I am.</p>
+                            <button class="work-open">View details &#8594;</button>
                         </div>
                     </article>
 
-                    <!-- Work 2 -->
-                    <article class="work_card">
-                        <div class="work_preview">
-                            <img src="images/work2.png" alt="Project 2 Preview" />
+                    <article class="work-card reveal" style="--delay: 0.08s"
+                        data-details="If I were a hero, I'd be Frosty. My real-life strength is Being Practical, and my Power Move is making the best decisions based on logic and efficiency. As a teammate, I can help my classmates by planning efficient strategies or solutions for the current situation. My Boss Battle is Focus and Procrastination: I sometimes fail to focus on what matters at the moment. My Level-Up Move is setting enough time for each task and reducing distractions while I work."
+                        data-reflection="Naming my weakness as a boss battle made it feel like something I can actually beat. Having a clear level-up move gives me a concrete plan instead of just feeling guilty about procrastinating."
+                        data-tools="Slide design, Self-assessment">
+                        <div class="work-preview">
+                            <img src="images/work_hero_frosty.jpg" alt="Slide introducing Emil's hero name Frosty with strengths and weaknesses" loading="lazy" />
                         </div>
-                        <div class="work_info">
-                            <span class="work_tag">Digital Art</span>
-                            <h2>Project Title 2</h2>
-                            <p>Short description of the artwork, concept, or visual storytelling behind this piece.</p>
+                        <div class="work-info">
+                            <span class="work-tag">IR-001 · Hero Activity</span>
+                            <h2>If I Were a Hero: Frosty</h2>
+                            <p>My hero identity, Frosty, with my real-life strength, power move, and the boss battle I'm working to beat.</p>
+                            <button class="work-open">View details &#8594;</button>
                         </div>
                     </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="works-section works-section--alt" id="evidence">
+                <div class="container">
+                    <div class="works-head reveal">
+                        <span class="eyebrow">Evidence of Growth</span>
+                        <h2 class="title title--purple"><span>Evidence of Growth</span></h2>
+                        <p class="lead">Projects that show the skills I'm building in 3D, UI/UX, digital art, and traditional art.</p>
+                    </div>
+                    <div class="works-grid">
+                    <article class="work-card reveal"
+                        data-details="A cartoon rocket built from simple shapes in Autodesk Maya, then textured, lit, and rendered."
+                        data-reflection="This project showed me how simple shapes can become something polished. Getting the lighting and materials right took patience, but it showed me how much they change the final look."
+                        data-tools="Autodesk Maya, Modeling, Lighting, Rendering"
+                        data-gallery='[{"src": "images/3d_rocket_render.jpg", "caption": "Final render"}, {"src": "images/3d_rocket_maya.jpg", "caption": "Modeling in Autodesk Maya"}]'>
+                        <div class="work-preview">
+                            <img src="images/3d_rocket_render.jpg" alt="Final render of a red and white 3D cartoon rocket" loading="lazy" style="object-position: center 35%" />
+                        </div>
+                        <div class="work-info">
+                            <span class="work-tag">3D Modeling</span>
+                            <h2>Rocket 3D Model</h2>
+                            <p>A cartoon rocket I modeled, textured, and lit, from the viewport to the final render.</p>
+                            <button class="work-open">View details &#8594;</button>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal" style="--delay: 0.08s"
+                        data-details="A website design for BLK 513 with a welcome page, best sellers, menu, store updates, store locations, and a contact page, all in the brand's bold purple, black, and yellow style."
+                        data-reflection="Designing a whole website taught me to keep a consistent style across many pages and to think about what visitors need to find quickly."
+                        data-tools="Figma, UI design, Layout"
+                        data-gallery='[{"src": "images/blk_welcome.jpg", "caption": "Welcome page"}, {"src": "images/blk_bestsellers.jpg", "caption": "Best sellers"}, {"src": "images/blk_menu.jpg", "caption": "Menu"}, {"src": "images/blk_update.jpg", "caption": "New store update"}, {"src": "images/blk_stores.jpg", "caption": "Stores"}, {"src": "images/blk_contact.jpg", "caption": "Contact us"}]'>
+                        <div class="work-preview">
+                            <img src="images/blk_welcome.jpg" alt="BLK 513 website welcome page design" loading="lazy" />
+                        </div>
+                        <div class="work-info">
+                            <span class="work-tag">UI / UX</span>
+                            <h2>BLK 513 Website Design</h2>
+                            <p>A multi-page website design for BLK 513 frozen yogurt.</p>
+                            <button class="work-open">View details &#8594;</button>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal"
+                        data-details="Bunot is a game character I designed. I started with a pencil concept sheet that explored his outfit, mask, spear, and name ideas, then turned it into a clean, colored digital design."
+                        data-reflection="Going from sketch to final design showed me how much an idea grows when I revise it. It's the same process I'll use when designing characters for games."
+                        data-tools="Adobe Fresco, Concept sketching, Character design"
+                        data-gallery='[{"src": "images/digital_bunot_final.jpg", "caption": "Final digital design"}, {"src": "images/trad_bunot_sketch.jpg", "caption": "Original pencil concept sketch"}]'>
+                        <div class="work-preview">
+                            <img src="images/digital_bunot_final.jpg" alt="Digital character design of Bunot with a mask and spear" loading="lazy" />
+                        </div>
+                        <div class="work-info">
+                            <span class="work-tag">Digital Art</span>
+                            <h2>Bunot Character Design</h2>
+                            <p>A game character I took from a pencil concept sketch to a final digital design.</p>
+                            <button class="work-open">View details &#8594;</button>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal" style="--delay: 0.08s"
+                        data-details="Hand-drawn pieces where I practice shading, proportions, and ideas on paper: a self-portrait and the concept sheet for my character Bunot."
+                        data-reflection="Working on paper means there's no undo button. It's teaching me to plan before I commit, which also helps with coding."
+                        data-tools="Pencil, Shading, Proportions"
+                        data-gallery='[{"src": "images/trad_selfportrait.jpg", "caption": "Self-portrait"}, {"src": "images/trad_bunot_sketch.jpg", "caption": "Bunot concept sketch"}]'>
+                        <div class="work-preview">
+                            <img src="images/trad_selfportrait.jpg" alt="Pencil self-portrait sketch" loading="lazy" style="object-position: center 30%" />
+                        </div>
+                        <div class="work-info">
+                            <span class="work-tag">Traditional Art</span>
+                            <h2>Pencil Sketches</h2>
+                            <p>A graphite self-portrait and a character concept sheet.</p>
+                            <button class="work-open">View details &#8594;</button>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <a class="brand" href="index.html"><span class="brand-mark">EB</span><span>Emil Baron</span></a>
+                <ul class="footer-links">
+                    <li><a href="index.html">Welcome</a></li>
+                    <li><a href="works.html">Best Works</a></li>
+                    <li><a href="competence.html">Competence</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="socials-mini">
+                    <a href="https://instagram.com/emilryle" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="images/instagram_logo.svg" alt="" /></a>
+                    <a href="https://facebook.com/emil.reily" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="images/facebook_logo.svg" alt="" /></a>
+                    <a href="https://www.linkedin.com/in/emil-baron-a58564402/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="images/linkedin_logo.svg" alt="" /></a>
+                </div>
+                <p class="footer-note">&copy; <span data-year>2026</span> Emil Reily A. Baron · Self-Development Portfolio</p>
+            </div>
+        </footer>
+
+        <button class="to-top" aria-label="Back to top">&#8593;</button>
+
+        <!-- Work detail pop-up -->
+        <dialog class="modal" id="work-modal" aria-labelledby="work-modal-title">
+            <button class="modal-close" data-close aria-label="Close">&times;</button>
+            <div class="modal-media"></div>
+            <div class="modal-body">
+                <span class="work-tag"></span>
+                <h2 id="work-modal-title"></h2>
+                <p data-field="desc"></p>
+                <div>
+                    <h3>What I learned</h3>
+                    <p class="reflection" data-field="reflection"></p>
+                </div>
+                <div>
+                    <h3>Tools &amp; skills</h3>
+                    <div class="chip-row" data-field="tools"></div>
                 </div>
             </div>
-        </main>
+        </dialog>
     </body>
 </html>
